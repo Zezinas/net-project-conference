@@ -27,7 +27,7 @@ class ConferenceController extends Controller
 
     public function store(ConferenceRequest $request): RedirectResponse
     {
-        Conference::create($request->validated());
+        Conference::query()->create($request->validated());
 
         return redirect()->route('conferences.index');
     }
@@ -61,5 +61,4 @@ class ConferenceController extends Controller
 
         return redirect()->route('conferences.index');
     }
-
 }
