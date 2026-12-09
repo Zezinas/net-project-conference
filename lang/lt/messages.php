@@ -7,4 +7,7 @@ return [
     'home_intro' => 'Peržiūrėkite būsimas konferencijas.',
     'language_english' => 'English',
     'language_lithuanian' => 'Lietuvių',
+    'date' => 'Data',
+    'address' => 'Adresas',
+    'no_conferences' => 'Konferencijų dar nėra.',
 ];

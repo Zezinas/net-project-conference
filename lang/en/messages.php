@@ -7,4 +7,7 @@ return [
     'home_intro' => 'Browse upcoming conferences.',
     'language_english' => 'English',
     'language_lithuanian' => 'Lietuvių',
+    'date' => 'Date',
+    'address' => 'Address',
+    'no_conferences' => 'No conferences have been added yet.',
 ];
