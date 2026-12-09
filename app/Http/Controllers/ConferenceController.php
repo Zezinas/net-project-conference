@@ -54,4 +54,12 @@ class ConferenceController extends Controller
 
         return redirect()->route('conferences.index');
     }
+
+    public function destroy(Conference $conference): RedirectResponse
+    {
+        $conference->delete();
+
+        return redirect()->route('conferences.index');
+    }
+
 }

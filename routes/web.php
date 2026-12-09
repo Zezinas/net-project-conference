@@ -20,3 +20,6 @@ Route::put('/conferences/{conference}', [ConferenceController::class, 'update'])
 
 Route::get('/conferences/{conference}', [ConferenceController::class, 'show'])
     ->name('conferences.show');
+
+Route::delete('/conferences/{conference}', [ConferenceController::class, 'destroy'])
+    ->name('conferences.destroy');
