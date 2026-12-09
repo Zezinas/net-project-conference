@@ -19,6 +19,18 @@
             </div>
 
             <div class="d-flex align-items-center gap-3">
+                @php
+                    $targetLocale = app()->getLocale() === 'en' ? 'lt' : 'en';
+                @endphp
+
+                <form method="POST" action="{{ route('language.switch') }}" class="m-0">
+                    @csrf
+                    <input type="hidden" name="locale" value="{{ $targetLocale }}">
+                    <button type="submit" class="btn btn-outline-secondary">
+                        {{ strtoupper($targetLocale) }}
+                    </button>
+                </form>
+
                 @guest
                     <a class="nav-link" href="{{ route('login') }}">
                         {{ __('messages.login') }}

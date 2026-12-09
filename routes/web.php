@@ -3,6 +3,7 @@
 use App\Http\Controllers\AuthenticationController;
 use App\Http\Controllers\ConferenceController;
 use Illuminate\Support\Facades\Route;
+use Illuminate\Http\Request;
 
 Route::get('/login', [AuthenticationController::class, 'create'])
     ->name('login');
@@ -36,3 +37,13 @@ Route::middleware('auth')->group(function () {
 
 Route::get('/conferences/{conference}', [ConferenceController::class, 'show'])
     ->name('conferences.show');
+
+Route::post('/language', function (Request $request) {
+    $locale = $request->input('locale');
+
+    abort_unless(in_array($locale, ['en', 'lt'], true), 404);
+
+    $request->session()->put('locale', $locale);
+
+    return back();
+})->name('language.switch');
