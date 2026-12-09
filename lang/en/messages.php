@@ -22,4 +22,13 @@ return [
     'cancel' => 'Cancel',
     'confirm_delete_title' => 'Delete this conference?',
     'confirm_delete_text' => 'This action cannot be undone.',
+    'login_title' => 'Administrator login',
+    'email' => 'Email',
+    'password' => 'Password',
+    'login' => 'Log in',
+    'email_required' => 'Enter your email address.',
+    'email_invalid' => 'Enter a valid email address.',
+    'password_required' => 'Enter your password.',
+    'login_failed' => 'The email or password is incorrect.',
+    'logout' => 'Log out',
 ];

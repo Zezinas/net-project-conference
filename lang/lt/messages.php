@@ -22,4 +22,13 @@ return [
     'cancel' => 'Atšaukti',
     'confirm_delete_title' => 'Ar tikrai norite pašalinti šią konferenciją?',
     'confirm_delete_text' => 'Šio veiksmo atšaukti negalima.',
+    'login_title' => 'Administratoriaus prisijungimas',
+    'email' => 'El. paštas',
+    'password' => 'Slaptažodis',
+    'login' => 'Prisijungti',
+    'email_required' => 'Įveskite el. pašto adresą.',
+    'email_invalid' => 'Įveskite galiojantį el. pašto adresą.',
+    'password_required' => 'Įveskite slaptažodį.',
+    'login_failed' => 'Neteisingas el. pašto adresas arba slaptažodis.',
+    'logout' => 'Atsijungti',
 ];

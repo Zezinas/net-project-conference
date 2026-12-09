@@ -1,7 +1,18 @@
 <?php
 
+use App\Http\Controllers\AuthenticationController;
 use App\Http\Controllers\ConferenceController;
 use Illuminate\Support\Facades\Route;
+
+Route::get('/login', [AuthenticationController::class, 'create'])
+    ->name('login');
+
+Route::post('/login', [AuthenticationController::class, 'store'])
+    ->name('login.store');
+
+Route::post('/logout', [AuthenticationController::class, 'destroy'])
+    ->middleware('auth')
+    ->name('logout');
 
 Route::get('/', [ConferenceController::class, 'index'])
     ->name('conferences.index');

@@ -9,12 +9,33 @@
 <body>
     <nav class="navbar bg-body-tertiary">
         <div class="container">
-            <a class="navbar-brand" href="{{ route('conferences.index') }}">
-                {{ __('messages.app_name') }}
-            </a>
-            <a class="nav-link" href="{{ route('conferences.index') }}">
-                {{ __('messages.home') }}
-            </a>
+            <div class="d-flex align-items-center gap-3">
+                <a class="navbar-brand" href="{{ route('conferences.index') }}">
+                    {{ __('messages.app_name') }}
+                </a>
+                <a class="nav-link" href="{{ route('conferences.index') }}">
+                    {{ __('messages.home') }}
+                </a>
+            </div>
+
+            <div class="d-flex align-items-center gap-3">
+                @guest
+                    <a class="nav-link" href="{{ route('login') }}">
+                        {{ __('messages.login') }}
+                    </a>
+                @endguest
+
+                @auth
+                    <span class="navbar-text">{{ auth()->user()->email }}</span>
+
+                    <form method="POST" action="{{ route('logout') }}">
+                        @csrf
+                        <button type="submit" class="btn btn-outline-secondary">
+                            {{ __('messages.logout') }}
+                        </button>
+                    </form>
+                @endauth
+            </div>
         </div>
     </nav>
 
