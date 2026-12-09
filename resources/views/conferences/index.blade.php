@@ -30,6 +30,23 @@
                    href="{{ route('conferences.edit', $conference) }}">
                     {{ __('messages.edit_conference') }}
                 </a>
+                <form
+                    method="POST"
+                    action="{{ route('conferences.destroy', $conference) }}"
+                    class="d-inline"
+                    data-confirm-delete
+                    data-confirm-title="{{ __('messages.confirm_delete_title') }}"
+                    data-confirm-text="{{ __('messages.confirm_delete_text') }}"
+                    data-confirm-button="{{ __('messages.delete') }}"
+                    data-cancel-button="{{ __('messages.cancel') }}"
+                >
+                    @csrf
+                    @method('DELETE')
+
+                    <button type="submit" class="btn btn-outline-danger mt-3">
+                        {{ __('messages.delete') }}
+                    </button>
+                </form>
             </div>
         </article>
     @empty

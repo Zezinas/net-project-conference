@@ -18,4 +18,8 @@ return [
     'edit_conference' => 'Redaguoti konferenciją',
     'add' => 'Pridėti',
     'update' => 'Atnaujinti',
+    'delete' => 'Šalinti',
+    'cancel' => 'Atšaukti',
+    'confirm_delete_title' => 'Ar tikrai norite pašalinti šią konferenciją?',
+    'confirm_delete_text' => 'Šio veiksmo atšaukti negalima.',
 ];

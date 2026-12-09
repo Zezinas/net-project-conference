@@ -18,4 +18,8 @@ return [
     'edit_conference' => 'Edit conference',
     'add' => 'Add',
     'update' => 'Update',
+    'delete' => 'Delete',
+    'cancel' => 'Cancel',
+    'confirm_delete_title' => 'Delete this conference?',
+    'confirm_delete_text' => 'This action cannot be undone.',
 ];
