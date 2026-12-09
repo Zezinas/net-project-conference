@@ -5,6 +5,10 @@
 @section('content')
     <h1 class="mb-4">{{ __('messages.home_heading') }}</h1>
 
+    <a class="btn btn-primary mb-3" href="{{ route('conferences.create') }}">
+        {{ __('messages.create_conference') }}
+    </a>
+
     @forelse ($conferences as $conference)
         <article class="card mb-3">
             <div class="card-body">
@@ -21,6 +25,10 @@
                 <a class="btn btn-outline-primary mt-3"
                    href="{{ route('conferences.show', $conference) }}">
                     {{ __('messages.view') }}
+                </a>
+                <a class="btn btn-outline-secondary mt-3"
+                   href="{{ route('conferences.edit', $conference) }}">
+                    {{ __('messages.edit_conference') }}
                 </a>
             </div>
         </article>
