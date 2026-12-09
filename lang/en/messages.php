@@ -12,4 +12,10 @@ return [
     'no_conferences' => 'No conferences have been added yet.',
     'view' => 'View',
     'back_to_list' => 'Back to conferences',
+    'title' => 'Title',
+    'description' => 'Description',
+    'create_conference' => 'Create conference',
+    'edit_conference' => 'Edit conference',
+    'add' => 'Add',
+    'update' => 'Update',
 ];

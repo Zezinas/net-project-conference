@@ -2,8 +2,10 @@
 
 namespace App\Http\Controllers;
 
+use App\Http\Requests\ConferenceRequest;
 use App\Models\Conference;
 use Illuminate\Contracts\View\View;
+use Illuminate\Http\RedirectResponse;
 
 class ConferenceController extends Controller
 {
@@ -18,10 +20,38 @@ class ConferenceController extends Controller
         ]);
     }
 
+    public function create(): View
+    {
+        return view('conferences.create');
+    }
+
+    public function store(ConferenceRequest $request): RedirectResponse
+    {
+        Conference::create($request->validated());
+
+        return redirect()->route('conferences.index');
+    }
+
     public function show(Conference $conference): View
     {
         return view('conferences.show', [
             'conference' => $conference,
         ]);
+    }
+
+    public function edit(Conference $conference): View
+    {
+        return view('conferences.edit', [
+            'conference' => $conference,
+        ]);
+    }
+
+    public function update(
+        ConferenceRequest $request,
+        Conference $conference
+    ): RedirectResponse {
+        $conference->update($request->validated());
+
+        return redirect()->route('conferences.index');
     }
 }

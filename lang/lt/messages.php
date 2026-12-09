@@ -12,4 +12,10 @@ return [
     'no_conferences' => 'Konferencijų dar nėra.',
     'view' => 'Peržiūrėti',
     'back_to_list' => 'Grįžti į konferencijas',
+    'title' => 'Pavadinimas',
+    'description' => 'Aprašymas',
+    'create_conference' => 'Nauja konferencija',
+    'edit_conference' => 'Redaguoti konferenciją',
+    'add' => 'Pridėti',
+    'update' => 'Atnaujinti',
 ];
