@@ -5,3 +5,6 @@ use Illuminate\Support\Facades\Route;
 
 Route::get('/', [ConferenceController::class, 'index'])
     ->name('conferences.index');
+
+Route::get('/conferences/{conference}', [ConferenceController::class, 'show'])
+    ->name('conferences.show');

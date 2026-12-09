@@ -18,6 +18,10 @@
                     <strong>{{ __('messages.address') }}:</strong>
                     {{ $conference->address }}
                 </p>
+                <a class="btn btn-outline-primary mt-3"
+                   href="{{ route('conferences.show', $conference) }}">
+                    {{ __('messages.view') }}
+                </a>
             </div>
         </article>
     @empty

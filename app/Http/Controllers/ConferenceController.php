@@ -17,4 +17,11 @@ class ConferenceController extends Controller
             'conferences' => $conferences,
         ]);
     }
+
+    public function show(Conference $conference): View
+    {
+        return view('conferences.show', [
+            'conference' => $conference,
+        ]);
+    }
 }

@@ -10,4 +10,6 @@ return [
     'date' => 'Date',
     'address' => 'Address',
     'no_conferences' => 'No conferences have been added yet.',
+    'view' => 'View',
+    'back_to_list' => 'Back to conferences',
 ];

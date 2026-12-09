@@ -10,4 +10,6 @@ return [
     'date' => 'Data',
     'address' => 'Adresas',
     'no_conferences' => 'Konferencijų dar nėra.',
+    'view' => 'Peržiūrėti',
+    'back_to_list' => 'Grįžti į konferencijas',
 ];
